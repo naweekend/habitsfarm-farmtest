@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+.tree {
+    position: relative;
+    transform-origin: bottom center;
+    animation: sway ease-in-out infinite alternate;
+}
+
+.tree-shadow {
+    animation: shadowMove ease-in-out infinite alternate;
+}
+
+@keyframes sway {
+    from {
+        transform: rotate(-2deg);
+    }
+
+    to {
+        transform: rotate(2deg);
+    }
+}
+
+@keyframes shadowMove {
+    from {
+        transform: translateX(-3px);
+    }
+
+    to {
+        transform: translateX(3px);
+    }
+}
